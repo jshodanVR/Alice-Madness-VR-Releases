@@ -41,7 +41,7 @@ This is an early public release and development is still ongoing. Expect occasio
 
 Your feedback, bug reports and suggestions will help shape the future of this project.
 
-💬 Join the community — [Discord](https://discord.com/channels/747967102895390741/1579950222199492692)
+💬 Join the community — [Discord](https://discord.gg/flat2vr)
 
 ## ♦ REQUIREMENTS
 
