@@ -69,7 +69,7 @@ This mod is being developed independently and shared for free. If you enjoy my w
 
 An unofficial OpenXR mod by **J.ShodanVR**. Play Chapter 1 in first or third person with tracked weapons and hands. You need your own installed copy of Alice: Madness Returns. No game installation or save files are included.
 
-**[Download 0.944 for Windows or Linux](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.944)**
+**[Download 0.944 for Windows](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.944)**
 
 Only **Chapter 1** is playable in VR in this release. Loading a later chapter displays a notice. Confirm it to return to the main menu. Back up your saves before testing.
 
@@ -81,10 +81,6 @@ Only **Chapter 1** is playable in VR in this release. Loading a later chapter di
 4. Launch in VR. Keep the launcher open until it restores the game files after you exit. If interrupted, reopen the same launcher to finish recovery.
 
 Native Stereo is recommended. AER is extremely experimental. See Readme.txt for compatibility mode, older installations and troubleshooting.
-
-## Linux / Steam Proton
-
-Use the separate Linux ZIP. Read **Linux/README.txt** before installing. It includes the Steam launch options for gestures and the custom trail, plus check, install, report and restore commands. This experimental package is Steam-only, Native Stereo at 2800 × 2800 per eye. Installation and restore were tested in a simulated environment. A live Proton headset test is pending.
 
 ## Controls
 
@@ -109,5 +105,5 @@ Gestures apply in first person and require the relevant equipment to be unlocked
 
 ## Reporting problems
 
-Include your headset, GPU, OpenXR runtime, rendering mode and steps to reproduce. Review **AliceVR-Debug.log** for personal paths before sharing it privately. On Windows look beside the launcher. On Proton use the report command in the Linux instructions.
+Include your headset, GPU, OpenXR runtime, rendering mode and steps to reproduce. Review **AliceVR-Debug.log** for personal paths before sharing it privately. On Windows look beside the launcher.
 
