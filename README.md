@@ -1,3 +1,67 @@
+*“We're all mad here.”*
+
+After months of development, countless experiments, and a few trips down the rabbit hole, I'm finally ready to open the doors to Wonderland.
+
+**Alice: Madness Returns VR is entering Public Alpha!**
+
+Experience American McGee's twisted Wonderland from a completely new perspective. Step into Alice's shoes, wield the Vorpal Blade with your own hands, and discover a world that was never meant to be experienced this close.
+
+Built from the ground up for PCVR, this unofficial VR mod brings a whole new dimension to one of the most visually distinctive games ever made.
+
+## ♦ KEY FEATURES
+
+🔪 **Full VR Motion Controls**  
+Physically swing the Vorpal Blade and Hobby Horse, aim the Pepper Grinder and Tea Cannon with your own hands.
+
+👁️ **First & Third Person VR**  
+Switch seamlessly between two perspectives at any moment. Experience Wonderland through Alice's eyes or watch her adventure unfold from above.
+
+🥽 **Native Stereo & AER Rendering**  
+Choose between two different rendering methods to find the right balance between visual quality and performance.
+
+🌍 **Adjustable World Scale**  
+Turn Wonderland into a miniature living diorama in third-person mode.
+
+⚙️ **Fully Customizable VR Experience**  
+Adjust resolution, weapon positioning, swing sensitivity, visual effects, HUD visibility and more through a dedicated in-game VR menu.
+
+📷 **Photo & Video Mode**  
+Freeze time, freely explore your surroundings and capture cinematic shots with a fully controllable camera.
+
+🐈‍⬛ **Cheshire's Tricks**  
+Some secrets are better left undiscovered…
+
+*I shrink to a whisper, yet sometimes I roar.*  
+*One pinch of bad luck, and Death knocks at my door.*  
+*What am I?*
+
+## ♦ PUBLIC ALPHA
+
+This is an early public release and development is still ongoing. Expect occasional graphical glitches, performance issues and features that may change as the mod evolves.
+
+Your feedback, bug reports and suggestions will help shape the future of this project.
+
+💬 Join the community — [Discord](https://discord.com/channels/747967102895390741/1579950222199492692)
+
+## ♦ REQUIREMENTS
+
+- A legitimate PC copy of Alice: Madness Returns
+- An OpenXR-compatible PCVR headset
+- Tracked VR controllers
+- A VR-capable gaming PC
+
+Tested with Pimax and Meta Quest 3 via Virtual Desktop.
+
+## ♦ SUPPORT THE PROJECT
+
+This mod is being developed independently and shared for free. If you enjoy my work and would like to support future development, every contribution is greatly appreciated.
+
+❤️ [Support me on Streamlabs](https://streamlabs.com/gamecvlt/tip)
+
+🥽 [Discover Pimax headsets – Affiliate link](https://store.pimax.com/it?ref=gamecvlt&utm_campaign=affiliate_promotions&utm_medium=affiliate&utm_source=goaffpro)
+
+---
+
 # Alice: Madness Returns VR 0.944
 
 An unofficial OpenXR mod by **J.ShodanVR**. Play Chapter 1 in first or third person with tracked weapons and hands. You need your own installed copy of Alice: Madness Returns. No game installation or save files are included.
