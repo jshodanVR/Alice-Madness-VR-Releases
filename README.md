@@ -1,3 +1,7 @@
+[![Alice: Madness Returns VR — New Trailer](assets/AliceVR-Brush-3.jpg)](https://www.youtube.com/watch?v=JWrErpOG2CA)
+
+**[▶ Watch the Alice: Madness Returns VR trailer on YouTube](https://www.youtube.com/watch?v=JWrErpOG2CA)**
+
 *“We're all mad here.”*
 
 After months of development, countless experiments, and a few trips down the rabbit hole, I'm finally ready to open the doors to Wonderland.
