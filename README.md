@@ -73,7 +73,11 @@ This mod is being developed independently and shared for free. If you enjoy my w
 
 An unofficial OpenXR mod by **J.ShodanVR**. Play Chapter 1 in first or third person with tracked weapons and hands. You need your own installed copy of Alice: Madness Returns. No game installation or save files are included.
 
-**[Download 0.944 for Windows](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.944)**
+**[Download 0.944 for Windows](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/download/0.944/AliceVR-0.944-Windows.zip)** · [Release notes](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.944)
+
+The updated Windows package includes nine chalkboard tutorials in English and Italian, with finer chalk lines and instructions for both gesture and button controls.
+
+[Browse all 14 earlier builds and their source code](History.md) · Archived builds have no chapter lock and may have issues in later chapters.
 
 Only **Chapter 1** is playable in VR in this release. Loading a later chapter displays a notice. Confirm it to return to the main menu. Back up your saves before testing.
 
