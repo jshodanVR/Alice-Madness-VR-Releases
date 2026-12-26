@@ -77,8 +77,6 @@ An unofficial OpenXR mod by **J.ShodanVR**. Play Chapter 1 in first or third per
 
 The updated Windows package includes nine chalkboard tutorials in English and Italian, with finer chalk lines and instructions for both gesture and button controls.
 
-[Browse all 14 earlier builds and their source code](History.md) · Archived builds have no chapter lock and may have issues in later chapters.
-
 Only **Chapter 1** is playable in VR in this release. Loading a later chapter displays a notice. Confirm it to return to the main menu. Back up your saves before testing.
 
 ## Windows
