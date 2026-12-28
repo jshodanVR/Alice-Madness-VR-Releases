@@ -69,15 +69,15 @@ This mod is being developed independently and shared for free. If you enjoy my w
 
 ---
 
-# Alice: Madness Returns VR 0.944
+# Alice: Madness Returns VR 0.947
 
-An unofficial OpenXR mod by **J.ShodanVR**. Play Chapter 1 in first or third person with tracked weapons and hands. You need your own installed copy of Alice: Madness Returns. No game installation or save files are included.
+An unofficial OpenXR mod by **J.ShodanVR**. Play Chapters 1 and 2 in first or third person with tracked weapons and hands. You need your own installed copy of Alice: Madness Returns. No game installation or save files are included.
 
-**[Download 0.944 for Windows](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/download/0.944/AliceVR-0.944-Windows.zip)** · [Release notes](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.944)
+**[Download 0.947 for Windows](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/download/0.947/AliceVR-0.947-Windows.zip)** · [Release notes](https://github.com/jshodanVR/Alice-Madness-VR-Releases/releases/tag/0.947)
 
-The updated Windows package includes nine chalkboard tutorials in English and Italian, with finer chalk lines and instructions for both gesture and button controls.
+Chapter 2, *Deluded Depths*, is now open in VR. The Windows package includes nine chalkboard tutorials in English and Italian, with finer chalk lines and instructions for both gesture and button controls.
 
-Only **Chapter 1** is playable in VR in this release. Loading a later chapter displays a notice. Confirm it to return to the main menu. Back up your saves before testing.
+Only **Chapters 1 and 2** are playable in VR in this release. Loading a later chapter displays a notice. Confirm it to return to the main menu. Back up your saves before testing.
 
 ## Windows
 
@@ -112,4 +112,5 @@ Gestures apply in first person and require the relevant equipment to be unlocked
 ## Reporting problems
 
 Include your headset, GPU, OpenXR runtime, rendering mode and steps to reproduce. Review **AliceVR-Debug.log** for personal paths before sharing it privately. On Windows look beside the launcher.
+
 
